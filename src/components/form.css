@@ -1,0 +1,80 @@
+/* Page background */
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main container */
+div {
+  text-align: center;
+}
+
+/* Form box */
+form {
+  background: #111;
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* Heading */
+h2 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+  color: #ccc;
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #222;
+  color: white;
+}
+
+/* Focus effect */
+input:focus {
+  border: 1px solid #ff4b2b;
+}
+
+/* Radio buttons section */
+input[type="radio"] {
+  margin-top: 10px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+/* Radio labels inline */
+input[type="radio"] + label {
+  display: inline;
+  margin-right: 15px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Output box */
+div p {
+  color: white;
+  background: #222;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
